@@ -1,0 +1,5 @@
+numpy
+soundfile
+Pillow
+av
+imageio-ffmpeg

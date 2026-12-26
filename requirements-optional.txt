@@ -1,0 +1,4 @@
+# Optional adapters; install only what you use.
+opentimelineio
+faster-whisper
+opencv-contrib-python
